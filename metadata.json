@@ -1,0 +1,9 @@
+
+{
+  "name": "EstateFlow - Premium Real Estate Platform",
+  "description": "A comprehensive real estate solution for buying, selling, and renting properties with AI-powered features, advanced filtering, and a robust admin dashboard.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
